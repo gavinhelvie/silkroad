@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 90">
+  <!-- legs -->
+  <g stroke="#6aa84f" stroke-width="5" stroke-linecap="round">
+    <line x1="22" y1="56" x2="22" y2="86"/>
+    <line x1="30" y1="58" x2="30" y2="86"/>
+    <line x1="46" y1="58" x2="46" y2="86"/>
+    <line x1="54" y1="56" x2="54" y2="86"/>
+  </g>
+  <!-- neck, head, body, hump, tail -->
+  <path d="M18 46 Q8 36 10 20" stroke="#6aa84f" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <ellipse cx="7" cy="16" rx="7" ry="4" fill="#6aa84f"/>
+  <ellipse cx="38" cy="48" rx="22" ry="13" fill="#6aa84f"/>
+  <ellipse cx="36" cy="36" rx="9" ry="9" fill="#6aa84f"/>
+  <path d="M60 46 Q68 50 66 60" stroke="#6aa84f" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- rider -->
+  <ellipse cx="36" cy="26" rx="5" ry="8" fill="#3b6b2a"/>
+  <circle cx="36" cy="14" r="4.5" fill="#e0b24a"/>
+</svg>
