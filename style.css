@@ -1,1 +1,39 @@
+/* ---------- Palette (approximate; we'll fine-tune later) ---------- */
+:root {
+  --link-green: #2b5e1e;
+  --price-red: #9b1c1c;
+  --text-grey: #777777;
+  --border-grey: #d6d6d6;
+  --page-bg: #ffffff;
+}
 
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--page-bg);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: #222;
+}
+
+/* ---------- Page layout: 3 columns ---------- */
+.page {
+  display: grid;
+  grid-template-columns: 220px 1fr 200px;
+  min-width: 1000px;
+}
+
+.site-header {
+  grid-column: 1 / -1;
+}
+
+/* TEMPORARY: dashed outlines so we can see the layout. Delete later. */
+.page > * {
+  outline: 1px dashed #999;
+  min-height: 80px;
+  padding: 8px;
+}
