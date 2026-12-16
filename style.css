@@ -161,8 +161,8 @@ body {
   position: relative;
   align-self: start;
   min-height: 0;
-  margin left: var(--sidebar-gap);
-  padding: 36px 8px 12px 16px;
+  margin-left: var(--sidebar-gap);
+  padding: 36px 8px 12px 12px;
   outline: none;
   background: #fff;
   border: 1px solid var(--border-grey);
@@ -173,7 +173,7 @@ body {
 .category-tab {
   position: absolute;
   top: -14px;
-  left: left: calc(var(--sidebar-gap) * -1);
+  left: calc(var(--sidebar-gap) * -1);
   padding: 4px 8px;
   font-size: 12px;
   color: #555;
