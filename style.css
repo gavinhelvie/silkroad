@@ -121,6 +121,9 @@ body {
   border-radius: 0 3px 3px 0;
   background: #eee;
 }
+.search-bar button:active {
+  background: linear-gradient(#dcdcdc, #fafafa);
+}
 
 /* Right: tagline, user, cart */
 .header-right {
