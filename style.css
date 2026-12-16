@@ -42,7 +42,7 @@ body {
   min-height: 0;
   padding: 6px 16px;
   outline: none;
-  border-bottom: 1px solid var(--border-grey);
+  /* border-bottom: 1px solid var(--border-grey); */
   background: linear-gradient(#ffffff, #f2f2f2);
 }
 
