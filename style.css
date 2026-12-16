@@ -167,6 +167,7 @@ body {
   background: #fff;
   border: 1px solid var(--border-grey);
   border-radius: 6px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.18);
 }
 
 .category-tab {
