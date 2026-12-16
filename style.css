@@ -114,7 +114,8 @@ body {
 .search-bar button {
   height: 30px;
   padding: 0 12px;
-  font-size: 13px;
+  font-family: Arial, Geneva, sans-serif;
+  font-size: 14px;
   color: #333;
   background: linear-gradient(#fafafa, #dcdcdc);
   border: 1px solid #c4c4c4;
