@@ -178,7 +178,8 @@ body {
   color: #555;
   background: #fff;
   border: 1px solid var(--border-grey);
-  border-radius: 6px;
+  border-left: none;
+  border-radius: 0 6px 6px 0;
 }
 
 /* The list itself */
