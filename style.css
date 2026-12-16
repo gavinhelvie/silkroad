@@ -56,6 +56,9 @@ body {
 .logo-img {
   height: 80px;
   width: auto;
+  position: relative;
+  top: 2px;
+  z-index: 3;
 }
 .logo-text {
   display: flex;
