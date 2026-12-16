@@ -293,3 +293,15 @@ body {
   color: #333;
   text-decoration: none;
 }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  grid-column: 1 / -1;
+  margin-top: 24px;
+  padding: 14px 16px;
+  border-top: 1px solid var(--border-grey);
+  background: #f7f7f7;
+  font-size: 12px;
+  text-align: center;
+  color: var(--text-grey);
+}
