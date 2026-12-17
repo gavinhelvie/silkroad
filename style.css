@@ -57,7 +57,7 @@ body {
   height: 80px;
   width: auto;
   position: relative;
-  top: 0px;
+  top: 1px;
   z-index: 3;
 }
 .logo-text {
