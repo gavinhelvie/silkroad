@@ -322,3 +322,8 @@ body {
   text-align: center;
   color: var(--text-grey);
 }
+
+/* ---------- Listing page ---------- */
+.page--two-col {
+  grid-template-columns: 220px 1fr;
+}
