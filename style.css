@@ -431,3 +431,14 @@ body {
 .listing-price a:hover {
   text-decoration: underline;
 }
+
+/* Variant: listing with no image */
+.listing .listing-thumb.listing-thumb--none {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  font-size: 13px;
+  color: #333;
+}
