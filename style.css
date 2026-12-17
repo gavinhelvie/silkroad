@@ -164,7 +164,7 @@ body {
   position: relative;
   align-self: start;
   min-height: 0;
-  margin-top: 0px;
+  margin-top: 1px;
   margin-left: var(--sidebar-gap);
   padding: 20px 8px 12px 12px;
   outline: none;
@@ -425,7 +425,7 @@ body {
 }
 .listing-price a {
   font-size: 11px;
-  color: #333;
+  color: var(--link-green);
   text-decoration: none;
 }
 .listing-price a:hover {
